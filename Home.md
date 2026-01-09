@@ -33,5 +33,28 @@ Il existe toujours des réseaux de neurones convolutifs (CNN) pour l'extraction 
 
 Pour un exemple d'entraînement des modèles de détection d'objets DETR sur n'importe quel jeu de données, cf ["Pipeline for Training DETR Object Detection Models"](https://visionbrick.com/pipeline-for-training-detr-object-detection-models/?source=post_page-----e02e710dd152---------------------------------------)
 
+# La segmentation
+La segmentation d'image est le processus de partitionnement d'une image en régions significatives (segments) — par exemple, séparer le premier plan de l'arrière-plan, isoler des objets ou diviser une image en zones de couleur ou de texture similaires. Une technique classique et relativement simple de segmentation est le clustering K-means appliqué dans l'espace des couleurs (ou des caractéristiques).
+
+## Le clustering K-means [[Feit1]](#Feit2) 
+L'algorithme K-means est un algorithme d'apprentissage automatique non supervisé largement utilisé pour le regroupement de points de données. 
+Il partitionne les données en K groupes en attribuant les points au centroïde le plus proche et en mettant à jour ces centroïdes de manière itérative.
+Il demeure l'une des techniques les plus simples et efficaces pour la segmentation d'images par couleur .
+Facile à mettre en œuvre et peu gourmand en ressources de calcul, il constitue un excellent point de départ pour quiconque s'initie à la vision par ordinateur et au clustering.
+Bien que les méthodes de segmentation modernes s'appuient désormais sur des architectures d'apprentissage profond telles que U-Net , Mask R-CNN ou SAM2 , l'algorithme des k-moyennes reste une base précieuse pour le prototypage rapide et l'exploration de données.
+
+##  Segment Anything (SAM) [[Feit2]](#Feit2) 
+
+SAM est un modèle de base pour la segmentation d’images capable de générer des masques pour presque n’importe quel objet avec un minimum d’instructions. Il est conçu pour la généralisation : il peut segmenter n'importe quel objet dans une image, même ceux qu'il n'a jamais vus lors de l'entraînement, à l'aide d'instructions simples ou d'une génération de masques entièrement automatique.
+
+Au cœur de SAM se trouve une architecture Vision Transformer (ViT) performante qui encode les images en cartes de caractéristiques riches.
+De plus, un encodeur d'invites et un décodeur de masques légers permettent de guider le modèle à l'aide de points, de boîtes ou de régions grossières, ou encore de se passer complètement de toute invite et de laisser le générateur de masques automatique proposer des masques de haute qualité pour l'ensemble de la scène.
+
+SAM est intéressant pour la pratique car au lieu de créer un nouveau modèle de segmentation pour chaque ensemble de données ou catégorie d'objets, vous pouvez initialiser des masques robustes avec SAM, puis les affiner uniquement là où c'est nécessaire.
+C'est un atout majeur pour le prototypage rapide, l'étiquetage des données et les tâches en aval telles que la pré-segmentation médicale, le nettoyage des catalogues de vente au détail, la perception robotique, l'analyse géospatiale et les outils créatifs.
+
 # Bibliographie
 * [Siromer, "3 Different Ways to Detect Objects in Python", ](https://medium.com/@siromermer/3-different-ways-to-detect-objects-in-python-e02e710dd152)
+* [Feit1]<a name="Feit1"></a> [Eran Feit, Python Image Segmentation Made Easy with OpenCV and K-means Algorithm
+](https://eranfeit.net/python-image-segmentation-made-easy-with-opencv-and-k-means-algorithm/)
+* [Feit2]<a name="Feit2"></a> [Eran Feit, Segment Anything Tutorial: Fast Auto Masks in Python](https://medium.com/image-segmentation-tutorials/segment-anything-tutorial-fast-auto-masks-in-python-c3f61555737e)
