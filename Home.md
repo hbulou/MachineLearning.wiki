@@ -53,8 +53,41 @@ De plus, un encodeur d'invites et un décodeur de masques légers permettent de 
 SAM est intéressant pour la pratique car au lieu de créer un nouveau modèle de segmentation pour chaque ensemble de données ou catégorie d'objets, vous pouvez initialiser des masques robustes avec SAM, puis les affiner uniquement là où c'est nécessaire.
 C'est un atout majeur pour le prototypage rapide, l'étiquetage des données et les tâches en aval telles que la pré-segmentation médicale, le nettoyage des catalogues de vente au détail, la perception robotique, l'analyse géospatiale et les outils créatifs.
 
+# La réduction de dimensionalité
+La réduction de dimensionnalité est une technique de machine learning et d'analyse de données qui consiste à réduire le nombre de variables (colonnes) d'un jeu de données tout en conservant le maximum d'informations pertinentes.
+
+Imaginez que vous essayiez de décrire une personne : au lieu d'utiliser 100 critères (taille des doigts, couleur de chaque mèche de cheveux, etc.), vous n'en gardez que 5 essentiels (taille, poids, âge, couleur des yeux, métier). Vous avez réduit la "dimension", mais vous savez toujours de qui on parle.
+
+<img width="697" height="399" alt="image" src="https://github.com/user-attachments/assets/3178a81e-671f-449b-a626-6cbb47d61446" />
+
+## Pourquoi est-ce utile ?
+Le passage d'un grand nombre de variables à un petit nombre permet de résoudre plusieurs problèmes :
+* Lutter contre le "Fléau de la Dimension" (Curse of Dimensionality) : Plus il y a de dimensions, plus les données deviennent "éparses", ce qui rend les algorithmes de calcul très lents et moins précis.
+* Visualisation : L'être humain ne peut visualiser des données que sur 2 ou 3 dimensions (graphiques 2D ou 3D). Réduire les données permet de "voir" des structures cachées.
+* Compression : Moins de données signifie moins de stockage et un entraînement plus rapide des modèles.
+* Suppression du bruit : En ignorant les variables insignifiantes, on améliore souvent la qualité de l'analyse.
+
+## Les deux approches principales
+Il existe deux manières majeures de réduire les dimensions :
+1. La Sélection de Variables (Feature Selection)
+On choisit de garder les meilleures variables et de supprimer les autres.
+>Exemple : Pour prédire le prix d'une maison, on garde la "surface" et le "quartier", mais on supprime la "couleur des rideaux".
+2. L'Extraction de Caractéristiques (Feature Extraction)
+On crée de nouvelles variables (latentes) qui sont des combinaisons des anciennes.
+>Exemple : Au lieu de garder "longueur" et "largeur" séparément, on crée une nouvelle variable "Superficie".
+
+| Technique                               | Type                | Cas d'usage                                                         |
+|-----------------------------------------|---------------------|---------------------------------------------------------------------|
+|PCA (Analyse en Composantes Principales) | Linéaire            | Le standard pour simplifier les données tout en gardant la variance |
+|t-SNE / UMAP                             | Non-linéaire        | Excellent pour la visualisation (créer des clusters de points en 2D)|
+|LDA (Linear Discriminant Analysis)       | Supervisé           | Utilisé pour maximiser la séparation entre différentes classes.     |
+|Auto-encodeurs                           | Réseaux de neurones | Pour des relations très complexes et compresser des images/sons.    |
+
+[cf](https://gemini.google.com/app/09c86ec643dbd33f)
+
 # Bibliographie
 * [Siromer, "3 Different Ways to Detect Objects in Python", ](https://medium.com/@siromermer/3-different-ways-to-detect-objects-in-python-e02e710dd152)
 * [Feit1]<a name="Feit1"></a> [Eran Feit, Python Image Segmentation Made Easy with OpenCV and K-means Algorithm
 ](https://eranfeit.net/python-image-segmentation-made-easy-with-opencv-and-k-means-algorithm/)
 * [Feit2]<a name="Feit2"></a> [Eran Feit, Segment Anything Tutorial: Fast Auto Masks in Python](https://medium.com/image-segmentation-tutorials/segment-anything-tutorial-fast-auto-masks-in-python-c3f61555737e)
+
