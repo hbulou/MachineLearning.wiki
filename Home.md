@@ -58,7 +58,6 @@ La réduction de dimensionnalité est une technique de machine learning et d'ana
 
 Imaginez que vous essayiez de décrire une personne : au lieu d'utiliser 100 critères (taille des doigts, couleur de chaque mèche de cheveux, etc.), vous n'en gardez que 5 essentiels (taille, poids, âge, couleur des yeux, métier). Vous avez réduit la "dimension", mais vous savez toujours de qui on parle.
 
-<img width="697" height="399" alt="image" src="https://github.com/user-attachments/assets/3178a81e-671f-449b-a626-6cbb47d61446" />
 
 ## Pourquoi est-ce utile ?
 Le passage d'un grand nombre de variables à un petit nombre permet de résoudre plusieurs problèmes :
@@ -76,6 +75,8 @@ On choisit de garder les meilleures variables et de supprimer les autres.
 On crée de nouvelles variables (latentes) qui sont des combinaisons des anciennes.
 >Exemple : Au lieu de garder "longueur" et "largeur" séparément, on crée une nouvelle variable "Superficie".
 
+## Les principaux algorithmes 
+
 | Technique                               | Type                | Cas d'usage                                                         |
 |-----------------------------------------|---------------------|---------------------------------------------------------------------|
 |PCA (Analyse en Composantes Principales) | Linéaire            | Le standard pour simplifier les données tout en gardant la variance |
@@ -85,9 +86,30 @@ On crée de nouvelles variables (latentes) qui sont des combinaisons des ancienn
 
 [cf](https://gemini.google.com/app/09c86ec643dbd33f)
 
+### UMAP (Uniform Manifold Approximation and Projection)[[Dey]](#Dey)
+
+MAP est un algorithme de réduction de dimensionnalité non linéaire basé sur des concepts mathématiques avancés issus de la topologie et de la théorie des variétés. Bien que les mathématiques sous-jacentes soient sophistiquées, l'intuition est simple :
+
+Les données de grande dimension se situent sur une variété de dimension inférieure.
+
+UMAP tente de capturer sa véritable structure dans un espace réduit, tout en conservant que les points proches les uns des autres dans un espace de grande dimension le restent également dans l'espace réduit.
+
+Concrètement, UMAP vous aide à transformer des ensembles de données complexes en visualisations 2D ou 3D significatives et en représentations compactes.
+<img width="697" height="399" alt="image" src="https://github.com/user-attachments/assets/3178a81e-671f-449b-a626-6cbb47d61446" />
+
+UMAP excelle dans des scénarios tels que :
+* Visualisation d'embeddings de grande dimension (par exemple, BERT, encodeurs d'images, vecteurs clients)
+* Le prétraitement pour le clustering UMAP → DBSCAN/HDBSCAN est une combinaison puissante
+* Accélérer les modèles d'apprentissage automatique : la réduction de dimensionnalité peut considérablement diminuer le temps d'entraînement.
+* Détection d'anomalies : les valeurs aberrantes deviennent faciles à repérer en 2D/3D.
+* Bioinformatique et génétique : UMAP est désormais largement utilisé pour analyser les données de séquençage d'ARN de cellules uniques.
+
+
 # Bibliographie
 * [Siromer, "3 Different Ways to Detect Objects in Python", ](https://medium.com/@siromermer/3-different-ways-to-detect-objects-in-python-e02e710dd152)
 * [Feit1]<a name="Feit1"></a> [Eran Feit, Python Image Segmentation Made Easy with OpenCV and K-means Algorithm
 ](https://eranfeit.net/python-image-segmentation-made-easy-with-opencv-and-k-means-algorithm/)
 * [Feit2]<a name="Feit2"></a> [Eran Feit, Segment Anything Tutorial: Fast Auto Masks in Python](https://medium.com/image-segmentation-tutorials/segment-anything-tutorial-fast-auto-masks-in-python-c3f61555737e)
+* [Dey]<a name="Dey"></a> [Roshmita Dey, UMAP: The Fast, Powerful Technique Behind Modern Dimensionality Reduction](https://medium.com/@roshmitadey/umap-the-fast-powerful-technique-behind-modern-dimensionality-reduction-1d12ed341c75)
+
 
