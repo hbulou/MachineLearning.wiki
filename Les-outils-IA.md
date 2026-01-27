@@ -9,6 +9,11 @@
 
 ## 🎨 Création visuelle & design
 
+### Nano Banana
+* pour générer et modifier des images
+* Pour l'essayer, il suffit de se rendre sur le site web [de Gemini](https://gemini.google.com/) , de sélectionner l'option « Créer des images » et de rédiger une requête détaillée pour générer l'image.
+* [plus d'infos](https://aimadesimple0.substack.com/p/the-ultimate-guide-to-google-nano)
+
 ### **RunwayML**
 
 👉 **IA pour la vidéo et les médias créatifs**
@@ -39,6 +44,14 @@
 * Responsive, animations propres, export web direct
 * Très orienté startup / landing pages
   **Idéal si** tu veux un site clean *vite*, sans coder
+
+---
+
+## Génération de présentations
+### Gamma
+### Guidde
+### Decktopus
+### [Snapdeck](https://www.snapdeck.app/)
 
 ---
 
@@ -87,6 +100,7 @@
 * Zéro hallucination hors corpus
 * Super pour cours, thèse, dossiers techniques
   **Idéal si** tu veux une IA “bibliothécaire” ultra fiable
+* [autre ressource](https://medium.com/@nitinfab/how-i-use-notebooklm-to-create-infographics-and-learn-10x-faster-with-6-practical-workflows-5598a15e814b)
 
 ---
 
