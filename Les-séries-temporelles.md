@@ -100,6 +100,9 @@ def  reconstruction_error ( original, reconstruit ):
 Quand l'utiliser : Modèles complexes, données multivariées, dépendances à long terme.
 
 ### Méthode 7 : ARIMA
+
+Voir également [Modèles de séries temporelles](https://github.com/hbulou/MachineLearning/wiki/Mod%C3%A8les-de-s%C3%A9ries-temporelles)
+
 Les approches basées sur ARIMA exploitent les résidus de prévision pour la détection d'anomalies. Le principe est simple : ajuster un modèle ARIMA aux données historiques, puis prévoir les valeurs futures. Les points où les valeurs réelles s'écartent significativement des prédictions sont signalés comme des anomalies. ARIMA excelle avec des données stationnaires ou différenciées et fonctionne particulièrement bien pour les séries univariées présentant des structures d'autocorrélation claires. Cependant, ARIMA exige une sélection rigoureuse des paramètres et devient inefficace lorsque les tendances changent fondamentalement.
 
 ## Types d'anomalies
@@ -160,6 +163,10 @@ anomalies = votes >= 2
 
 -----------------------------------------------------------------------------------------------------------------
 # bibliothèque d'apprentissage automatique spécialement conçue pour les données de séries temporelles
+
+## Prophet (Facebook)
+
+Prophet, la bibliothèque de prévision de séries temporelles de Facebook, combine la décomposition saisonnière et la détection de ruptures. En modélisant explicitement la tendance, la saisonnalité et les effets des jours fériés, Prophet identifie automatiquement les anomalies comme des écarts par rapport à ces composantes. Son principal avantage réside dans l'interprétabilité : on comprend précisément pourquoi un point est signalé. Cela la rend idéale pour les contextes professionnels où l'explicabilité est essentielle, même si elle est moins flexible que l'apprentissage profond pour les modèles extrêmement complexes.
 
 ## tslearn
 Elle intègre des outils 
