@@ -23,7 +23,6 @@
 * Très utilisée dans le cinéma, la pub et le motion design
   **Idéal si** tu fais de la création vidéo avancée sans pipeline lourd (After Effects, etc.)
 
----
 
 ### **Leonardo AI**
 
@@ -34,7 +33,6 @@
 * Très apprécié par les artistes et game designers
   **Idéal si** tu veux du visuel de qualité avec une vraie direction artistique
 
----
 
 ### **Framer AI**
 
@@ -66,7 +64,6 @@
 * Très apprécié pour l’analyse scientifique et l’écriture
   **Idéal si** tu travailles sur des documents complexes ou académiques
 
----
 
 ### **Gemini**
 
@@ -90,7 +87,6 @@
 * Alternative crédible à Google + lecture de papiers
   **Idéal si** tu fais de la recherche, de la veille ou de l’état de l’art
 
----
 
 ### **NotebookLM**
 
@@ -115,7 +111,6 @@
 * Génération, refactoring, debug intelligent
   **Idéal si** tu codes sérieusement (Python, ML, web, etc.)
 
----
 
 ### **Stitch**
 
@@ -126,7 +121,6 @@
 * Encore émergent mais prometteur
   **Idéal si** tu veux prototyper rapidement une interface
 
----
 
 ### **Lovable**
 
