@@ -6,5 +6,9 @@
 - les réseaux neuronaux profonds 
 - les méthodes d'ensemble (comme XGBoost et les forêts aléatoires)
 
+# Gestion des données manquantes
+
+[XGBoost](https://medium.com/@roshmitadey/how-xgboost-handles-missing-values-8744032176d2)
+
 # Liens utils
 [Comment créer des prompts efficaces : guide du débutant](https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/generation-de-contenus-texte-image-son-video/comment-0)
