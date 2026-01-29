@@ -6,6 +6,10 @@
 - les réseaux neuronaux profonds 
 - les méthodes d'ensemble (comme XGBoost et les forêts aléatoires)
 
+# Les CNN
+
+[Convolutional Neural Networks (CNNs)](https://medium.com/@kiranvutukuri/44-convolutional-neural-networks-cnns-a8c98e0ca170)
+
 # Gestion des données manquantes
 
 [XGBoost](https://medium.com/@roshmitadey/how-xgboost-handles-missing-values-8744032176d2)
