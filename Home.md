@@ -16,7 +16,11 @@
 
 # La segmentation
 
-[Segmentation avec U-Net : "U-net Medical Segmentation with TensorFlow and Keras (Polyp segmentation)"](https://eranfeit.net/u-net-medical-segmentation-with-tensorflow-and-keras-polyp-segmentation/)
+## Ressources à lire
+
+* [Segmentation avec U-Net : "U-net Medical Segmentation with TensorFlow and Keras (Polyp segmentation)"](https://eranfeit.net/u-net-medical-segmentation-with-tensorflow-and-keras-polyp-segmentation/)
+* [UNet PyTorch Tutorial: Build a Segmentation Model, 2026](https://medium.com/image-segmentation-tutorials/unet-pytorch-tutorial-build-a-segmentation-model-eb62e8525b75)
+
 
 ## Segmentation sémantique 
 chaque pixel est étiqueté avec une classe.
