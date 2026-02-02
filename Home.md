@@ -16,3 +16,7 @@
 
 # Liens utils
 [Comment créer des prompts efficaces : guide du débutant](https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/generation-de-contenus-texte-image-son-video/comment-0)
+
+# A lire
+
+[Introduction to Learning Theory](https://medium.com/@kdwaMachineLearning/introduction-to-learning-theory-a23438bee45b)
