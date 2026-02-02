@@ -15,6 +15,9 @@
 [XGBoost](https://medium.com/@roshmitadey/how-xgboost-handles-missing-values-8744032176d2)
 
 # La segmentation
+
+[Segmentation avec U-Net : "U-net Medical Segmentation with TensorFlow and Keras (Polyp segmentation)"](https://eranfeit.net/u-net-medical-segmentation-with-tensorflow-and-keras-polyp-segmentation/)
+
 ## Segmentation sémantique 
 chaque pixel est étiqueté avec une classe.
 Par exemple : « tous ces pixels représentent la route », « tous ces pixels représentent le ciel », « tous ces pixels représentent l’herbe ».
@@ -29,8 +32,9 @@ Cependant, la segmentation d'instances se concentre généralement sur les « ch
 
 ## Segmentation panoptique
 
-[Segmentation panoptique Detectron2 simplifiée pour les débutants](https://medium.com/image-segmentation-tutorials/detectron2-panoptic-segmentation-made-easy-for-beginners-9f56319bb6cc)
- offre les deux simultanément.
+[Source : Segmentation panoptique Detectron2 simplifiée pour les débutants](https://medium.com/image-segmentation-tutorials/detectron2-panoptic-segmentation-made-easy-for-beginners-9f56319bb6cc)
+
+Elle offre les deux simultanément.
 Elle vous permet de comprendre la scène dans son ensemble grâce à :
 1. Attribuer une étiquette sémantique à chaque pixel (route, ciel, mur, herbe, etc.).
 2. Séparer chaque instance d'objet distincte (Personne 1 vs Personne 2, Voiture 1 vs Voiture 2, etc.).
