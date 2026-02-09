@@ -12,7 +12,7 @@ Les auto-encodeurs sont sont un cas particulier de modèles encodeur-décodeur[[
 
 L'objectif d'un auto-encodeur est de découvrir les caractéristiques cachées dans les données. Cependant, sa particularité réside dans sa méthode d'apprentissage, souvent qualifiée d'auto-supervisée. Bien qu'il ne nécessite pas d'étiquettes externes, il dispose d'un objectif clair pour évaluer la qualité de ses prédictions : les données d'entrée originales. Cela permet à l'auto-encodeur d'évaluer la précision de sa reconstruction des données, ce qui est généralement impossible dans un contexte d'apprentissage non supervisé.
 
-
+L'un des principaux atouts des auto-encodeurs, comparés à d'autres techniques de réduction de dimensionnalité comme l'ACP (Analyse en Composantes Principales) , réside dans leur capacité à capturer les relations non linéaires au sein des données. Ceci est rendu possible grâce à l'utilisation de fonctions d'activation non linéaires, telles que la fonction sigmoïde ou ReLU.
 
 
 
@@ -55,13 +55,38 @@ Minimiser L(θ, φ) garantit que le réseau apprend à reproduire des échantill
 --------------------------------------------------------
 # Utilisation
 
+
+Les autoencodeurs peuvent être personnalisés pour différents types de données et applications :
+* Données séquentielles : via RNN ou LSTM, adaptées aux textes ou aux séries temporelles.
+* Images : utilisant un réseau de neurones convolutif (CNN), optimal pour les photos et les vidéos.
+* Données complexes : avec des architectures hybrides ou de transformateurs.
+
 Les autoencodeurs trouvent de nombreuses applications dans des contextes spécifiques, tels que la détection d'anomalies, le clustering et la reconstruction de caractéristiques.
+
 
 ## Compression des données 
 Un auto-encodeur réduit la quantité d’informations nécessaires pour représenter les données, ce qui est utile pour stocker des images ou des vidéos dans un espace réduit.
 
 ## Débruitage
  Cette technique supprime le bruit des images, améliorant ainsi leur qualité. Par exemple, elle permet d’améliorer une photo prise en basse lumière.
+ 
+ Les auto-encodeurs débruiteurs (DAE) sont une variante d'auto-encodeurs conçue pour apprendre à restaurer des données corrompues en supprimant le bruit ajouté aux entrées . Leur capacité de réduction du bruit les rend idéaux pour les tâches de prétraitement et pour la construction de représentations latentes robustes.
+ 
+ ### Comment fonctionnent les DAE
+Lors de l'entraînement, les données d'entrée sont délibérément modifiées par l'ajout de bruit (par exemple, bruit gaussien, bruit impulsionnel ou masquage de certaines parties). L'objectif n'est pas de reconstruire les données corrompues, mais de retrouver la version originale non bruitée. L'encodeur réduit les données corrompues en une représentation compressée et robuste, le décodeur reconstruit les données originales en supprimant le bruit, et l'erreur de reconstruction est mesurée en comparant la sortie avec la version originale non corrompue des données (la « vérité terrain »).
+
+La fonction de perte évalue l'écart entre la sortie reconstruite et les données originales. Un exemple courant de fonction de perte est l'erreur quadratique moyenne (EQM) entre les données originales et les données reconstruites.
+
+
+<img width="309" height="103" alt="image" src="https://github.com/user-attachments/assets/a320855a-a0eb-40b9-8692-c4542041547f" />
+
+### Avantages des auto-encodeurs débruiteurs
+Les DAE apprennent des représentations indépendantes des variations non pertinentes dans les données, ce qui les rend utiles pour travailler avec des entrées bruitées ou partiellement corrompues.
+
+L'ajout de bruit augmente implicitement la variabilité des données d'entraînement, agissant comme une forme de régularisation qui réduit le risque de mémoriser les détails spécifiques des données. Les auto-encodeurs débruiteurs (DAE) sont utilisés pour « nettoyer » les données bruitées, telles que les images et les fichiers audio, améliorant ainsi leur qualité pour les analyses ultérieures. Les principes du débruitage ont été adoptés dans des architectures génératives avancées, comme la diffusion stable, afin de générer des images de haute qualité à partir d'entrées bruitées.
+
+
+
 
 ## Reconnaissance faciale
 L'auto-encodeur extrait les caractéristiques essentielles des visages, simplifiant ainsi la comparaison des images.
@@ -73,6 +98,14 @@ La capacité des auto-encodeurs à ne capturer que la structure essentielle des 
 
 Ils apprennent à quoi ressemble la « normalité », et lorsqu'on leur présente quelque chose qui sort de cette structure apprise, la reconstruction échoue, ce qui entraîne une erreur de reconstruction élevée.
 
+
+# Entrainement
+
+## Facteurs clés dans la conception d'un auto-encodeur
+
+### La taille du goulot d'étranglement 
+La taille du goulot d'étranglement (ou code) détermine le degré de compression des données. Un code trop volumineux peut conduire à une reconstruction quasi parfaite, mais au risque de perdre tout avantage en termes de compression. À l'inverse, un code trop petit risque de ne pas contenir suffisamment d'informations pour une bonne reconstruction.
+De plus, augmenter la profondeur de l'auto-encodeur permet au modèle de capturer des motifs plus complexes, mais peut ralentir l'entraînement. Ensuite, les couches de l'encodeur réduisent progressivement le nombre de nœuds, jusqu'à atteindre un minimum au niveau du goulot d'étranglement. Enfin, les couches du décodeur augmentent le nombre de nœuds pour restaurer les données dans leur forme originale. En conclusion, le choix de la fonction de perte dépend du type de données et de l'application.
 
 
 
@@ -87,7 +120,9 @@ Francesco Franco, 28 janvier 2026](https://pub.aimind.so/introduction-to-autoenc
 
 
 
-<a id="encodeur-decodeur"></a>[1] <details> <summary>Les encodeur-décodeur</summary>
+<a id="encodeur-decodeur"></a>[1] 
+<details> 
+<summary>Les encodeur-décodeur</summary>
 Cependant, tous les modèles encodeur-décodeur ne sont pas des autoencodeurs.
 Un modèle encodeur-décodeur est une architecture flexible utilisée dans de nombreuses applications d'apprentissage profond. Dans ce type de modèle, l'encodeur extrait les caractéristiques essentielles de l'entrée, tandis que le décodeur génère une sortie à partir de ces caractéristiques. 
 <b>Contrairement aux auto-encodeurs, la sortie n'est pas nécessairement une copie de l'entrée.</b>
