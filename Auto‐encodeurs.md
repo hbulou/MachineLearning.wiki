@@ -99,6 +99,22 @@ La capacité des auto-encodeurs à ne capturer que la structure essentielle des 
 Ils apprennent à quoi ressemble la « normalité », et lorsqu'on leur présente quelque chose qui sort de cette structure apprise, la reconstruction échoue, ce qui entraîne une erreur de reconstruction élevée.
 
 
+## Auto-encodeurs variationnels
+Les auto-encodeurs variationnels (VAE)[[2]](*VAE) représentent une évolution sophistiquée des auto-encodeurs, conçus non seulement pour compresser les données, mais aussi pour générer de nouveaux échantillons à partir des distributions apprises grâce aux données d'entraînement. Cela les rend particulièrement performants en tant que modèles génératifs probabilistes. Consultez le lien ci-dessus pour une discussion plus détaillée.
+
+Contrairement aux auto-encodeurs classiques qui encodent l'entrée en un seul vecteur discret, les VAE modélisent l'espace latent comme une distribution probabiliste continue. L'espace latent est représenté par deux vecteurs :
+
+* Moyenne (μ) : représente le centre de la distribution latente.
+* Écart type (σ) : représente la variabilité autour de la moyenne.
+Les VAE ne transforment pas une entrée en un point unique de l'espace latent, mais en une distribution, ce qui permet une génération de données plus diversifiée. Une fois entraîné, un VAE peut échantillonner de nouveaux points dans l'espace latent à l'aide d'une distribution normale standard. Grâce à la distribution probabiliste apprise, les échantillons nouvellement générés sont cohérents avec la distribution originale des données d'entraînement.
+
+<img width="650" height="343" alt="image" src="https://github.com/user-attachments/assets/25b3fb2f-119d-494f-adf0-120eb8debdf1" />
+
+
+## Avantages des VAE
+Les VAE peuvent générer de nouvelles données conformes à la distribution originale, ce qui est utile pour des applications telles que la génération d'images, de signaux et de textes. Grâce à la continuité de l'espace latent, les VAE permettent l'interpolation entre deux points de cet espace, assurant ainsi des transitions fluides entre les données. Des variantes comme les VAE conditionnels permettent de contrôler les caractéristiques des échantillons générés en fournissant des entrées conditionnelles supplémentaires.
+
+----------------------------------------------------------------------------
 # Entrainement
 
 ## Facteurs clés dans la conception d'un auto-encodeur
@@ -132,3 +148,4 @@ Par exemple, dans la traduction automatique (modèles séquence-à-séquence, se
 Dans les modèles de segmentation d'images comme U-Net, l'encodeur extrait les caractéristiques de l'image (par exemple, les contours ou les textures), tandis que le décodeur les utilise pour construire des masques de segmentation qui identifient des objets spécifiques dans l'image. Dans ces cas, les modèles encodeur-décodeur sont entraînés de manière supervisée, à l'aide de données étiquetées. Pour la segmentation d'images, le modèle apprend en comparant ses prédictions (masques générés) aux masques fournis par des experts.
 </details>
 
+<a id="VAE"></a>[2] ["An Introduction to Variational Autoencoders (VAEs)", Francesco Franco, Apr 22, 2025](https://medium.com/h7w/an-introduction-to-variational-autoencoders-vaes-305bacb75fbb)
