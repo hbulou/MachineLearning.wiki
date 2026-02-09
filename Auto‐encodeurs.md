@@ -12,17 +12,9 @@ Les auto-encodeurs sont sont un cas particulier de modèles [encodeur-décodeur]
 
 L'objectif d'un auto-encodeur est de découvrir les caractéristiques cachées dans les données. Cependant, sa particularité réside dans sa méthode d'apprentissage, souvent qualifiée d'auto-supervisée. Bien qu'il ne nécessite pas d'étiquettes externes, il dispose d'un objectif clair pour évaluer la qualité de ses prédictions : les données d'entrée originales. Cela permet à l'auto-encodeur d'évaluer la précision de sa reconstruction des données, ce qui est généralement impossible dans un contexte d'apprentissage non supervisé.
 
-<details>
-<a id="encodeur-decodeur"></a>
-<summary>Les encodeur-décodeur</summary>
-Cependant, tous les modèles encodeur-décodeur ne sont pas des autoencodeurs.
-Un modèle encodeur-décodeur est une architecture flexible utilisée dans de nombreuses applications d'apprentissage profond. Dans ce type de modèle, l'encodeur extrait les caractéristiques essentielles de l'entrée, tandis que le décodeur génère une sortie à partir de ces caractéristiques. 
-<b>Contrairement aux auto-encodeurs, la sortie n'est pas nécessairement une copie de l'entrée.</b>
 
-Par exemple, dans la traduction automatique (modèles séquence-à-séquence, seq2seq), l'encodeur transforme une phrase dans une langue (par exemple, l'italien) en une représentation latente, que le décodeur utilise pour générer la traduction dans une autre langue (par exemple, l'anglais).
 
-Dans les modèles de segmentation d'images comme U-Net, l'encodeur extrait les caractéristiques de l'image (par exemple, les contours ou les textures), tandis que le décodeur les utilise pour construire des masques de segmentation qui identifient des objets spécifiques dans l'image. Dans ces cas, les modèles encodeur-décodeur sont entraînés de manière supervisée, à l'aide de données étiquetées. Pour la segmentation d'images, le modèle apprend en comparant ses prédictions (masques générés) aux masques fournis par des experts.
-</details>
+
 
 
 
@@ -59,6 +51,7 @@ Il existe plusieurs fonctions l(x,𝑥̂ ) pour évaluer l'erreur :
 Minimiser L(θ, φ) garantit que le réseau apprend à reproduire des échantillons normaux avec une erreur minimale.
 
 
+
 --------------------------------------------------------
 # Utilisation
 
@@ -91,3 +84,19 @@ Autoencoders for Anomaly Detection, Roshmita Dey, 2025](https://medium.com/@rosh
 
 ["Introduction to Autoencoders with TensorFlow and Keras", 
 Francesco Franco, 28 janvier 2026](https://pub.aimind.so/introduction-to-autoencoders-with-tensorflow-and-keras-d750c851054e)
+
+
+
+[^1]
+<details>
+<a id="encodeur-decodeur"></a>
+<summary>Les encodeur-décodeur</summary>
+Cependant, tous les modèles encodeur-décodeur ne sont pas des autoencodeurs.
+Un modèle encodeur-décodeur est une architecture flexible utilisée dans de nombreuses applications d'apprentissage profond. Dans ce type de modèle, l'encodeur extrait les caractéristiques essentielles de l'entrée, tandis que le décodeur génère une sortie à partir de ces caractéristiques. 
+<b>Contrairement aux auto-encodeurs, la sortie n'est pas nécessairement une copie de l'entrée.</b>
+
+Par exemple, dans la traduction automatique (modèles séquence-à-séquence, seq2seq), l'encodeur transforme une phrase dans une langue (par exemple, l'italien) en une représentation latente, que le décodeur utilise pour générer la traduction dans une autre langue (par exemple, l'anglais).
+
+Dans les modèles de segmentation d'images comme U-Net, l'encodeur extrait les caractéristiques de l'image (par exemple, les contours ou les textures), tandis que le décodeur les utilise pour construire des masques de segmentation qui identifient des objets spécifiques dans l'image. Dans ces cas, les modèles encodeur-décodeur sont entraînés de manière supervisée, à l'aide de données étiquetées. Pour la segmentation d'images, le modèle apprend en comparant ses prédictions (masques générés) aux masques fournis par des experts.
+</details>
+
