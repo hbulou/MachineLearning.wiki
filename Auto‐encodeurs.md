@@ -8,7 +8,7 @@ Lorsqu'un auto-encodeur fonctionne, il transforme les données d'entrée en une 
 Un autoencodeur se compose toujours de deux parties principales : 
 * un encodeur qui transforme les données d’entrée en une représentation compacte 
 * un décodeur qui utilise cette représentation pour reconstruire les données d’entrée originales. 
-Les auto-encodeurs sont sont un cas particulier de modèles [encodeur-décodeur](encodeur-decodeur) et servent à reconstruire le signal d'entrée original. Leur particularité est qu'ils fonctionnent en mode non supervisé : ils ne nécessitent pas de données étiquetées pour l'apprentissage.
+Les auto-encodeurs sont sont un cas particulier de modèles [encodeur-décodeur](#encodeur-decodeur) et servent à reconstruire le signal d'entrée original. Leur particularité est qu'ils fonctionnent en mode non supervisé : ils ne nécessitent pas de données étiquetées pour l'apprentissage.
 
 L'objectif d'un auto-encodeur est de découvrir les caractéristiques cachées dans les données. Cependant, sa particularité réside dans sa méthode d'apprentissage, souvent qualifiée d'auto-supervisée. Bien qu'il ne nécessite pas d'étiquettes externes, il dispose d'un objectif clair pour évaluer la qualité de ses prédictions : les données d'entrée originales. Cela permet à l'auto-encodeur d'évaluer la précision de sa reconstruction des données, ce qui est généralement impossible dans un contexte d'apprentissage non supervisé.
 
