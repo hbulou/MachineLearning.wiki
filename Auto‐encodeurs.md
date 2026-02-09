@@ -87,8 +87,7 @@ Francesco Franco, 28 janvier 2026](https://pub.aimind.so/introduction-to-autoenc
 
 
 
-[^1]: <details>
-<a id="encodeur-decodeur"></a>
+[^1]: encodeur-decodeur <details>
 <summary>Les encodeur-décodeur</summary>
 Cependant, tous les modèles encodeur-décodeur ne sont pas des autoencodeurs.
 Un modèle encodeur-décodeur est une architecture flexible utilisée dans de nombreuses applications d'apprentissage profond. Dans ce type de modèle, l'encodeur extrait les caractéristiques essentielles de l'entrée, tandis que le décodeur génère une sortie à partir de ces caractéristiques. 
