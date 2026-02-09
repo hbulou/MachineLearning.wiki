@@ -14,6 +14,10 @@
 
 [XGBoost](https://medium.com/@roshmitadey/how-xgboost-handles-missing-values-8744032176d2)
 
+# Les architectures
+
+[Les auto-encodeurs](https://github.com/hbulou/MachineLearning/wiki/Auto%E2%80%90encodeurs)
+
 # La segmentation
 
 ## Ressources à lire
