@@ -87,8 +87,7 @@ Francesco Franco, 28 janvier 2026](https://pub.aimind.so/introduction-to-autoenc
 
 
 
-[^1]
-<details>
+[^1]: <details>
 <a id="encodeur-decodeur"></a>
 <summary>Les encodeur-décodeur</summary>
 Cependant, tous les modèles encodeur-décodeur ne sont pas des autoencodeurs.
