@@ -12,3 +12,24 @@ Les Réseaux de Neurones Récurrents (RNN) sont une famille de réseaux de neuro
 
 
 >* **GRU (Gated Recurrent Unit) :** Il s'agit d'une version simplifiée du LSTM qui ne comporte que deux portes (mise à jour et réinitialisation) et pas de cellule mémoire séparée, ce qui les rend moins coûteux en calcul tout en restant très performants.
+
+# Bibliographie
+
+## Référence fondatrice des RNN (historique)
+
+* référence générale sur les RNN :
+<pre>
+Rumelhart, Hinton & Williams (1986)
+Learning representations by back-propagating errors
+Nature, 323, 533–536.
+</pre>
+C’est l’article fondateur du backpropagation, base de l’entraînement des RNN.
+
+
+## Référence GRU
+<pre>
+Cho et al. (2014)
+Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation
+EMNLP 2014.
+</pre>
+C’est l’article qui introduit le GRU.
