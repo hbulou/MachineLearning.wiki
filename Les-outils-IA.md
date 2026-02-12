@@ -111,6 +111,33 @@
 * Génération, refactoring, debug intelligent
   **Idéal si** tu codes sérieusement (Python, ML, web, etc.)
 
+**Cursor ([https://cursor.com/](https://cursor.com/))** est un **éditeur de code (IDE) assisté par intelligence artificielle** conçu pour aider les développeurs à écrire, comprendre, modifier et améliorer du code plus rapidement et plus efficacement grâce à des fonctionnalités d’IA avancées. ([[Wikipédia](https://fr.wikipedia.org/wiki/Cursor_%28%C3%A9diteur_de_code%29?utm_source=chatgpt.com)][1])
+
+Voici ce que c’est exactement et ce qu’il fait :
+
+#### 🧠 Qu’est-ce que Cursor ?
+
+* **IDE alimenté par IA** : Cursor est un environnement de développement intégré qui utilise des modèles d’IA pour assister les développeurs dans leurs tâches de programmation. ([[Wikipédia](https://fr.wikipedia.org/wiki/Cursor_%28%C3%A9diteur_de_code%29?utm_source=chatgpt.com)][1])
+* **Basé sur Visual Studio Code** : Il est construit à partir d’un fork de *Visual Studio Code*, tout en ajoutant une couche d’IA plus profonde que celle des extensions classiques d’éditeurs. ([[Wikipédia](https://fr.wikipedia.org/wiki/Cursor_%28%C3%A9diteur_de_code%29?utm_source=chatgpt.com)][1])
+* **Fonctions d’assistance intelligente** : Cursor peut générer du code à partir de descriptions en langage naturel, faire de l’autocomplétion, aider à déboguer et refactoriser, et comprendre l’intégralité d’une base de code pour répondre à des requêtes. ([[Wikipédia](https://fr.wikipedia.org/wiki/Cursor_%28%C3%A9diteur_de_code%29?utm_source=chatgpt.com)][1])
+* **Compatibilité avec l’écosystème VS Code** : Il prend en charge les extensions, thèmes et raccourcis de VS Code, ce qui facilite la transition pour les utilisateurs habitués à ce dernier. ([[insideapp.fr](https://www.insideapp.fr/publications/cursor-ide-ia.html?utm_source=chatgpt.com)][2])
+
+#### 🚀 Objectif et vision
+
+Cursor n’est pas juste un éditeur statique : c’est conçu comme un **partenaire de programmation**, augmentant la productivité et aidant à automatiser des tâches complexes via des assistants IA, parfois appelés **agents**. ([[Cursor](https://cursor.com/docs/agent/overview?utm_source=chatgpt.com)][3])
+
+#### 📌 Points clés
+
+* Disponible pour **Windows, macOS et Linux**. ([[Wikipédia](https://fr.wikipedia.org/wiki/Cursor_%28%C3%A9diteur_de_code%29?utm_source=chatgpt.com)][1])
+* Développé par la société **Anysphere Inc.**, fondée par des diplômés du MIT. ([[Wikipédia](https://fr.wikipedia.org/wiki/Cursor_%28%C3%A9diteur_de_code%29?utm_source=chatgpt.com)][1])
+* Conçu pour intégrer l’IA de manière native dans l’expérience de développement. ([[frenchweb.fr](https://www.frenchweb.fr/connaissez-vous-cursor-lediteur-de-code-ia-qui-veut-reinventer-le-developpement-logiciel/455694?utm_source=chatgpt.com)][4])
+
+En résumé, *Cursor.com* te propose un **éditeur de code moderne avec une IA intégrée**, qui va bien au-delà du simple autocomplétion classique : il comprend ton projet, anticipe ce que tu veux faire, et peut générer ou modifier du code en réponse à des instructions en langage naturel. ([[Wikipédia](https://fr.wikipedia.org/wiki/Cursor_%28%C3%A9diteur_de_code%29?utm_source=chatgpt.com)][1])
+
+[1]: https://fr.wikipedia.org/wiki/Cursor_%28%C3%A9diteur_de_code%29?utm_source=chatgpt.com "Cursor (éditeur de code)"
+[2]: https://www.insideapp.fr/publications/cursor-ide-ia.html?utm_source=chatgpt.com "Cursor : notre avis sur cet IDE intégrant l'IA pour ... - inside|app"
+[3]: https://cursor.com/docs/agent/overview?utm_source=chatgpt.com "Overview | Cursor Docs"
+[4]: https://www.frenchweb.fr/connaissez-vous-cursor-lediteur-de-code-ia-qui-veut-reinventer-le-developpement-logiciel/455694?utm_source=chatgpt.com "Connaissez-vous Cursor ? L'éditeur de code IA qui veut ..."
 
 ### **Stitch**
 
