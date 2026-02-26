@@ -1,4 +1,154 @@
-**Vue d’ensemble claire et comparative** des outils d’IA
+# Introduction
+
+From [When to Use ChatGPT vs. Claude vs. Gemini vs. NotebookLM: The AI Model Decision Matrix, Mihailo Zoi, janvier 2026](https://medium.com/@kombib/ai-model-decision-matrix-d4b0c922c68c)
+
+Les quatre archétypes : Oracle, Diplomate, Intégrateur, Miroir
+* L'Oracle (ChatGPT) : Confiance sans contexte
+* Le Diplomate (Claude) : Nuance avec hésitation
+* L'Intégrateur (Gémeaux) : Connexion à travers votre écosystème
+* Le Miroir (NotebookLM) : Réflexion sans invention
+
+##L'Oracle (ChatGPT) : Idéal pour l'exploration
+**Architecture** : Contexte ouvert. Optimisée pour l'engagement.
+
+Utilisez ceci lorsque :
+* S’aventurer en terrain inconnu : « Expliquez la blockchain à un fondateur non technique. »
+* Génération rapide d'idées : « 10 angles d'approche pour écrire sur le télétravail »
+* La rapidité prime sur la précision : « Rédigez un courriel rapidement. »
+
+**Exemple** : J’ai demandé à ChatGPT de me fournir cinq cadres d’analyse pour organiser 77 stratégies NotebookLM. Je les ai obtenus en 30 secondes. Idéal pour explorer, mais peu efficace pour choisir les meilleurs.
+
+**Angle mort** : Impossible de savoir ce que le système ignore de vous . Il comble les lacunes par des suppositions.
+
+
+
+## Le Diplomate (Claude) : Idéal pour une analyse nuancée
+**Architecture** : Contexte ouvert, optimisé pour la sécurité plutôt que pour la confiance.
+
+Utilisez ceci lorsque :
+* Un raisonnement rigoureux est nécessaire : « Quelles sont les implications éthiques de ce cas d’utilisation de l’IA ? »
+* Perspectives multiples : « Analysez cela à partir de trois cadres philosophiques. »
+* Un territoire moralement ambigu : « Dois-je utiliser des images générées par l’IA ? »
+
+**Exemple** : J’ai interrogé Claude sur les images générées par IA. Réponse négative, par oui ou par non. Réponse plus nuancée : considérations relatives au droit d’auteur, risques de perception par le lecteur, alternatives et questions à se poser en premier lieu.
+
+**Point aveugle** : Des nuances si subtiles qu’on peut confondre nuance et indécision.
+
+## L'intégrateur (Gemini) : idéal pour les tâches multiplateformes
+**Architecture** : Contexte ouvert + intégration de l'écosystème Google + traitement multimodal.
+
+Utilisez ceci lorsque :
+* Utilisation des outils Google : « Analyser les données de cette feuille de calcul, trouver des images complémentaires, rédiger un document. »
+* Tâches multimodales : « Que représente cette image et quel est son lien avec ce document ? »
+* Besoin d'informations en temps réel : « Que se passe-t-il avec X en ce moment ? »
+* Travail de longue durée : Traitement de bases de code ou de manuscrits entiers
+
+**Exemple** : J'ai demandé à Gemini d'analyser mes statistiques Medium, de trouver les catégories les plus performantes et de les relier aux tendances de recherche.
+
+**Point faible** : trop général, mais expert en rien. L’intégration est certes puissante, mais chaque fonctionnalité est souvent surpassée par des outils spécialisés.
+
+## Le Miroir (NotebookLM) : Idéal pour la validation des décisions
+**Architecture** : Contexte fermé (RAG). Fonctionne uniquement avec vos documents téléchargés.
+
+Utilisez ceci lorsque :
+* Valider votre raisonnement : « Où se trouvent les contradictions dans ces documents stratégiques ? »
+* Les enjeux de la décision sont importants : « Sur la base de CES données, dois-je changer de cap ? »
+
+Vous souhaitez être tenu responsable : « Qu’est-ce que j’évite ? »
+
+**Exemple** : J’ai mis en ligne cinq articles NotebookLM. J’ai demandé des points de vue manquants. Réponse : « Aucune solution en cas de dysfonctionnement de NotebookLM. » Ce manque est devenu le sujet de mon prochain article.
+
+Cette lacune a influencé mon choix pour le prochain article.
+
+Voici ce qui distingue le Mirror :
+* NotebookLM ne donne pas de réponses.
+* NotebookLM supprime les excuses.
+
+**Angle mort** :Si la réponse ne se trouve pas dans vos sources, elles ne peuvent pas vous aider. On obtient des résultats erronés si les données d'entrée sont mauvaises.
+
+## Les modes de défaillance : que se passe-t-il lorsque vous faites le mauvais choix ?
+Les outils d'IA ne se contentent pas d'échouer différemment — ils échouent.systématiquement, chacun à sa manière.
+
+### ChatGPT (Oracle) → Biais d'action :
+Les décisions hâtives, prises sans contexte personnel, conduisent à des actions qui semblent productives, mais qui reposent sur des solutions génériques. Il en résulte souvent un gaspillage d'efforts sur des approches inadaptées à votre situation ou à vos objectifs.
+
+### Claude (Diplomate) → Paralysie décisionnelle :
+Tant de points de vue, tant de nuances, qu’on n’arrive jamais à se décider. Cela peut engendrer une indécision permanente, une perte de temps et une stagnation, car l’analyse retarde les actions nécessaires.
+
+### Gemini (Intégrateur) → Approche centrée sur l'outil :
+La solution est dictée par les capacités de l'outil, et non par votre problème réel. Cela conduit souvent à des flux de travail automatisés ou à des systèmes qui ne répondent pas à vos besoins fondamentaux, entraînant un gaspillage de temps et de ressources.
+
+### NotebookLM (Miroir) → Fausse confiance provenant de mauvaises sources
+Si vos documents téléchargés sont incorrects, NotebookLM renverra ces erreurs avec une autorité totale.
+
+Le problème n'est pas l'IA. Le problème réside dans une inadéquation entre les architectures cognitives.
+
+## Le flux de travail Morpheus : combiner les quatre
+Le véritable atout ne réside pas dans le choix d'un modèle, mais dans la connaissance de la séquence à utiliser.
+
+### Phase 1 : Découverte (Oracle/Intégrateur)
+ChatGPT vous présente toutes les approches possibles. Gemini vous indique les tendances actuelles et connecte les données de votre écosystème.
+
+### Phase 2 : Analyse (Diplomate)
+Claude révèle les compromis entre ces approches.
+
+### Phase 3 : Validation (Miroir)
+NotebookLM ancre tout dans votre contexte spécifique.
+
+### Phase 4 : Décision (Vous)
+
+## Exemple concret : dois-je proposer des services de conseil ou du contenu commercialisé ?
+
+* ChatGPT a cartographié les modèles. 
+* Gemini a vérifié les statistiques. 
+* Claude a examiné les compromis. 
+* NotebookLM a résumé : « Votre texte suggère un contenu commercialisé. »
+
+Décision : Abonnement Gumroad. Résultat : 28 ventes, taux de conversion de 11,2 %.
+
+L'Oracle a proposé des options. Le Diplomate a offert une perspective. L'Intégrateur a fourni des données. Le Miroir a donné une direction. J'ai pris la décision.
+
+## Vérification de l'outil IA en 30 secondes
+Avant d'ouvrir un outil d'IA, répondez à ces trois questions :
+
+### Est-ce que je prends une décision ou est-ce que j'explore des options ?
+* Si vous explorez → Oracle ou Integrator. 
+* Si vous prenez une décision → Mirror en premier.
+
+### Ai-je un contexte personnel dans les documents ou seulement en tête ?
+* Dans les documents → Miroir. 
+* Dans ma tête → Oracle ou Diplomat pour l’externaliser d’abord.
+
+### Ai-je besoin de vitesse, de prudence, de connexion ou d'un miroir ?
+* Vitesse → ChatGPT. 
+* Prudence → Claude. 
+* Connexion → Gemini. 
+* Honnêteté → NotebookLM.
+
+Si vous ne connaissez pas la réponse à la première question → n'ouvrez pas ChatGPT.
+
+Si la réponse obtenue vous convient avant même d'avoir vérifié le contexte, vous êtes déjà en zone dangereuse.
+
+Le piège consiste à demander à l'Oracle de valider des décisions. Il le fera, certes, mais il validera une décision, pas la vôtre.
+
+## Pourquoi c'est important
+Nous appartenons à la première génération capable d'externaliser la cognition à grande échelle. C'est soit la libération, soit l'abdication.
+
+La plupart des outils d'IA optimisent l'exécution. Très peu vous aident à décider ce qui mérite d'être exécuté.
+
+* L'Oracle vous rend plus rapide. 
+* Le Diplomate vous rend plus prudent. 
+* L'Intégrateur vous rend plus connecté. 
+* Le Miroir vous rend plus honnête.
+
+Mais aucun d'eux ne vous rend plus intelligent.C'est toujours votre travail.
+
+Choisissez en fonction de vos besoins, et non de ce qui vous semble productif. La confiance sans contexte coûte cher.
+
+
+--------------------------
+# Vue d’ensemble synthétique et comparative des outils d’IA
+
 - **ce pour quoi ils sont faits**, 
 - **leurs forces**,
 - **quand les utiliser**.
