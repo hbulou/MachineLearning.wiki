@@ -193,6 +193,11 @@ Choisissez en fonction de vos besoins, et non de ce qui vous semble productif. L
 * Très orienté startup / landing pages
   **Idéal si** tu veux un site clean *vite*, sans coder
 
+### **Napkin**
+[Napkin](https://www.napkin.ai/)
+👉 **Napkin simplifie la création de visuels pour toute idée ou texte.**
+*Ces visuels ne se limitent pas aux graphiques ; il peut s'agir de diagrammes, de dessins, et bien plus encore. Napkin peut également créer des présentations complètes, des propositions et des documents*
+
 ---
 
 ## Génération de présentations
