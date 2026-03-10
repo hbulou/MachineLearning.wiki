@@ -164,7 +164,7 @@ Choisissez en fonction de vos besoins, et non de ce qui vous semble productif. L
 * Pour l'essayer, il suffit de se rendre sur le site web [de Gemini](https://gemini.google.com/) , de sélectionner l'option « Créer des images » et de rédiger une requête détaillée pour générer l'image.
 * [plus d'infos](https://aimadesimple0.substack.com/p/the-ultimate-guide-to-google-nano)
 
-### **RunwayML**
+### RunwayML
 
 👉 **IA pour la vidéo et les médias créatifs**
 
@@ -174,7 +174,7 @@ Choisissez en fonction de vos besoins, et non de ce qui vous semble productif. L
   **Idéal si** tu fais de la création vidéo avancée sans pipeline lourd (After Effects, etc.)
 
 
-### **Leonardo AI**
+### Leonardo AI
 
 👉 **Génération d’images orientée design & game art**
 
@@ -184,7 +184,7 @@ Choisissez en fonction de vos besoins, et non de ce qui vous semble productif. L
   **Idéal si** tu veux du visuel de qualité avec une vraie direction artistique
 
 
-### **Framer AI**
+### Framer AI
 
 👉 **Création de sites web à partir de texte**
 
@@ -193,15 +193,27 @@ Choisissez en fonction de vos besoins, et non de ce qui vous semble productif. L
 * Très orienté startup / landing pages
   **Idéal si** tu veux un site clean *vite*, sans coder
 
-### **Napkin**
+### Napkin
 [Napkin](https://www.napkin.ai/)
 👉 **Napkin simplifie la création de visuels pour toute idée ou texte.**
 *Ces visuels ne se limitent pas aux graphiques ; il peut s'agir de diagrammes, de dessins, et bien plus encore. Napkin peut également créer des présentations complètes, des propositions et des documents*
+
+### Recraft
+👉 **Un générateur d'images vectorielles de qualité professionnelle.**
+
+* Logos
+* Icônes
+* Graphiques vectoriels
+* Illustrations
 
 ---
 
 ## Génération de présentations
 ### Gamma
+👉 **Transforme instantanément vos idées en diapositives**
+* Créez des présentations automatiquement 
+* De magnifiques modèles
+* Transforme un texte en présentations commerciales
 ### Guidde
 ### Decktopus
 ### [Snapdeck](https://www.snapdeck.app/)
@@ -210,7 +222,7 @@ Choisissez en fonction de vos besoins, et non de ce qui vous semble productif. L
 
 ## 🤖 Assistants IA généralistes (raisonnement & texte)
 
-### **Claude**
+### Claude
 
 👉 **Assistant IA très fort en raisonnement long**
 
@@ -220,7 +232,7 @@ Choisissez en fonction de vos besoins, et non de ce qui vous semble productif. L
   **Idéal si** tu travailles sur des documents complexes ou académiques
 
 
-### **Gemini**
+### Gemini
 
 👉 **IA multimodale intégrée à l’écosystème Google**
 
@@ -233,7 +245,7 @@ Choisissez en fonction de vos besoins, et non de ce qui vous semble productif. L
 
 ## 🔍 Recherche & veille intelligente
 
-### **Perplexity**
+### Perplexity
 
 👉 **Moteur de recherche augmenté par IA**
 
@@ -243,7 +255,7 @@ Choisissez en fonction de vos besoins, et non de ce qui vous semble productif. L
   **Idéal si** tu fais de la recherche, de la veille ou de l’état de l’art
 
 
-### **NotebookLM**
+### NotebookLM
 
 👉 **IA qui travaille uniquement sur TES documents**
 
@@ -257,7 +269,7 @@ Choisissez en fonction de vos besoins, et non de ce qui vous semble productif. L
 
 ## 💻 Développement & productivité technique
 
-### **Cursor**
+### Cursor
 
 👉 **Éditeur de code avec IA intégrée**
 
@@ -363,6 +375,10 @@ Oui — il existe **beaucoup d’autres outils d’IA intéressants selon ton us
 ---
 
 ## 🧑‍💻 Dev / Data / Code
+
+### BlackBox AI
+
+### autres
 
 * **Tabnine** – auto-complétion de code IA.
 * **Replit Ghostwriter** – IA dans l’éditeur Replit.
