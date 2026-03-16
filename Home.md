@@ -1,5 +1,12 @@
 
 [Les outils IA](https://github.com/hbulou/MachineLearning/wiki/Les-outils-IA)
+-------
+
+L'apprentissage automatique se décline en trois paradigmes. 
+* En apprentissage supervisé, on fournit à l'ordinateur un ensemble de données étiquetées, comme un professeur fournit un corrigé. 
+* En apprentissage non supervisé, on lui fournit des données non étiquetées et on lui demande de découvrir par lui-même des modèles cachés.
+* En apprentissage par renforcement (RL). Le RL ne consiste pas à apprendre à partir d’un ensemble de données statiques ; il s’agit d’apprendre par l’interaction active et le retour d’information. C’est ce qui se rapproche le plus de la façon dont les humains et les animaux apprennent dans le monde réel, par essais et erreurs.
+
 
 ------
 * [Auto‐encodeurs](https://github.com/hbulou/ObjectDetection/wiki/Auto%E2%80%90encodeurs)
