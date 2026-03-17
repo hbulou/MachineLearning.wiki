@@ -5,7 +5,7 @@
 L'apprentissage automatique se décline en trois paradigmes. 
 * En apprentissage supervisé, on fournit à l'ordinateur un ensemble de données étiquetées, comme un professeur fournit un corrigé. 
 * En apprentissage non supervisé, on lui fournit des données non étiquetées et on lui demande de découvrir par lui-même des modèles cachés.
-* En apprentissage par renforcement (RL). Le RL ne consiste pas à apprendre à partir d’un ensemble de données statiques ; il s’agit d’apprendre par l’interaction active et le retour d’information. C’est ce qui se rapproche le plus de la façon dont les humains et les animaux apprennent dans le monde réel, par essais et erreurs.
+* En [apprentissage par renforcement (RL)](https://github.com/hbulou/MachineLearning/wiki/Apprentissage-par-renforcement). Le RL ne consiste pas à apprendre à partir d’un ensemble de données statiques ; il s’agit d’apprendre par l’interaction active et le retour d’information. C’est ce qui se rapproche le plus de la façon dont les humains et les animaux apprennent dans le monde réel, par essais et erreurs.
 
 
 ------
@@ -15,6 +15,7 @@ L'apprentissage automatique se décline en trois paradigmes.
 * [Réseaux de neurones récurrents (RNN)](https://github.com/hbulou/MachineLearning/wiki/R%C3%A9seaux-de-Neurones-R%C3%A9currents-(RNN))
 * [Réseaux de neurones récurrents bidirectionnels (Bi‐RNN)](https://github.com/hbulou/MachineLearning/wiki/R%C3%A9seaux-de-neurones-r%C3%A9currents-bidirectionnels-(Bi%E2%80%90RNN))
 * [Le Long Short-Term Memory (LSTM)](https://github.com/hbulou/MachineLearning/wiki/Le-Long-Short%E2%80%90Term-Memory-(LSTM))
+* [Apprentissage par enforcement](https://github.com/hbulou/MachineLearning/wiki/Apprentissage-par-renforcement)
 
 # Les modèles d'apprentissage automatique
 - les réseaux neuronaux profonds 
