@@ -1,5 +1,6 @@
 # Les 5 composantes de l'apprentissage par renforcement
 
+
 Chaque problème d'apprentissage par renforcement peut être décomposé en cinq composantes essentielles.
 ## L'agent
 L' agent est l'apprenant et le décideur. C'est l'entité que nous essayons d'éduquer.
@@ -51,3 +52,9 @@ Surtout, l'objectif de l'agent n'est pas seulement d'obtenir la prochaine récom
 
 # Conclusion
 L'apprentissage par renforcement est un cadre puissant pour entraîner des agents intelligents à résoudre des problèmes complexes. En comprenant ses composantes essentielles — l' agent qui tente de maximiser ses récompenses en agissant dans différents états de son environnement — vous disposez des bases nécessaires pour comprendre même les systèmes d'apprentissage par renforcement les plus avancés, de l'IA ludique à la robotique de nouvelle génération.
+
+# Bibliographie
+["What is Reinforcement Learning? A Beginner’s Guide to Agents and Rewards
+Reinforcement Learning (RL) — Agents, Actions & Rewards explained."
+Christian Bernecker, 15 octobre 2025]
+(https://christianbernecker.medium.com/what-is-reinforcement-learning-a-beginners-guide-to-agents-and-rewards-f95f26c61ca0)
