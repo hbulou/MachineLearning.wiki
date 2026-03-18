@@ -16,6 +16,7 @@ L'apprentissage automatique se décline en trois paradigmes.
 * [Réseaux de neurones récurrents bidirectionnels (Bi‐RNN)](https://github.com/hbulou/MachineLearning/wiki/R%C3%A9seaux-de-neurones-r%C3%A9currents-bidirectionnels-(Bi%E2%80%90RNN))
 * [Le Long Short-Term Memory (LSTM)](https://github.com/hbulou/MachineLearning/wiki/Le-Long-Short%E2%80%90Term-Memory-(LSTM))
 * [Apprentissage par enforcement](https://github.com/hbulou/MachineLearning/wiki/Apprentissage-par-renforcement)
+* [Les prévisions temporelles](https://github.com/hbulou/MachineLearning/wiki/Pr%C3%A9visions-temporelles)
 
 # Les modèles d'apprentissage automatique
 - les réseaux neuronaux profonds 
