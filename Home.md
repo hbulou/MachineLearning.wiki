@@ -6,9 +6,13 @@ L'apprentissage automatique se décline en trois paradigmes.
 * En apprentissage supervisé, on fournit à l'ordinateur un ensemble de données étiquetées, comme un professeur fournit un corrigé. 
 * En apprentissage non supervisé, on lui fournit des données non étiquetées et on lui demande de découvrir par lui-même des modèles cachés.
 * En [apprentissage par renforcement (RL)](https://github.com/hbulou/MachineLearning/wiki/Apprentissage-par-renforcement). Le RL ne consiste pas à apprendre à partir d’un ensemble de données statiques ; il s’agit d’apprendre par l’interaction active et le retour d’information. C’est ce qui se rapproche le plus de la façon dont les humains et les animaux apprennent dans le monde réel, par essais et erreurs.
+
 ------
+
 [La segmentation](https://github.com/hbulou/MachineLearning/wiki/La-segmentation)
+
 ------
+
 * [Auto‐encodeurs](https://github.com/hbulou/ObjectDetection/wiki/Auto%E2%80%90encodeurs)
 * [Clustering (regroupement)](https://github.com/hbulou/ObjectDetection/wiki/Clustering-(regroupement))
 * [Architectures de modèle pour la détection d'objets sur des images](https://github.com/hbulou/ObjectDetection/wiki/Architectures-de-mod%C3%A8le-pour-la-d%C3%A9tection-d'objets-sur-des-images)
