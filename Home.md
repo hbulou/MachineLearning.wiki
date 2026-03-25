@@ -34,51 +34,7 @@ L'apprentissage automatique se décline en trois paradigmes.
 
 [Les auto-encodeurs](https://github.com/hbulou/MachineLearning/wiki/Auto%E2%80%90encodeurs)
 
-# La segmentation
 
-## Ressources à lire
-
-* [Segmentation avec U-Net : "U-net Medical Segmentation with TensorFlow and Keras (Polyp segmentation)"](https://eranfeit.net/u-net-medical-segmentation-with-tensorflow-and-keras-polyp-segmentation/)
-* [UNet PyTorch Tutorial: Build a Segmentation Model, 2026](https://medium.com/image-segmentation-tutorials/unet-pytorch-tutorial-build-a-segmentation-model-eb62e8525b75)
-
-
-## Segmentation sémantique 
-chaque pixel est étiqueté avec une classe.
-Par exemple : « tous ces pixels représentent la route », « tous ces pixels représentent le ciel », « tous ces pixels représentent l’herbe ».
-Mais cette méthode ne précise pas quelle voiture est laquelle ni combien de personnes sont présentes dans l’image.
-Chaque pixel représentant une « personne » est simplement représenté par « personne ».
-
-## Segmentation d'instances 
- chaque objet est identifié séparément.
-On ne parle pas simplement de « personne »
-, mais de « Personne 1 », « Personne 2 », « Personne 3 », et on dessine un masque distinct pour chacune.
-Cependant, la segmentation d'instances se concentre généralement sur les « choses » — les objets que l'on peut compter — et ne prend pas toujours en compte l'arrière-plan, comme le ciel ou la route, avec une précision pixel par pixel.
-
-## Segmentation panoptique
-
-[Source : Segmentation panoptique Detectron2 simplifiée pour les débutants](https://medium.com/image-segmentation-tutorials/detectron2-panoptic-segmentation-made-easy-for-beginners-9f56319bb6cc)
-
-Elle offre les deux simultanément.
-Elle vous permet de comprendre la scène dans son ensemble grâce à :
-1. Attribuer une étiquette sémantique à chaque pixel (route, ciel, mur, herbe, etc.).
-2. Séparer chaque instance d'objet distincte (Personne 1 vs Personne 2, Voiture 1 vs Voiture 2, etc.).
-
-Ainsi, au lieu de simplement dire « il y a des voitures ici », la segmentation panoptique peut vous indiquer :
-
-* quels pixels appartiennent exactement à la voiture 1,
-* qui appartiennent à la voiture 2,
-* quels pixels représentent la route,
-* quels pixels représentent le trottoir,
-* quels pixels sont en train de se construire,
-* et quels pixels représentent le ciel.
-
-Autrement dit, la segmentation panoptique répond à deux questions à la fois :
-* « Que représente tout cela sur cette image ? »
-* « Où se trouve exactement chaque élément sur l’image ? »
-
-C'est pourquoi cette technologie est si précieuse en robotique, conduite autonome, analyse des données de vente au détail, zones de sécurité, analyse des données sportives, imagerie médicale, et bien plus encore.
-Elle ne se contente pas de détecter des objets ;
-elle permet de comprendre l'environnement dans son intégralité.
 
 
 
