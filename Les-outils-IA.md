@@ -68,6 +68,7 @@ Voici ce qui distingue le Mirror :
 
 **Exemples d'utilisations de NotebookLM** 
 * [Lire des articles de recherche à l'ère des LLM](https://pandeyparul.medium.com/reading-research-papers-in-the-age-of-llms-63b127d2ad38)
+* [Comment transformer Google NotebookLM en votre tuteur IA personnel ultime (sans hallucinations)](https://naemazam.medium.com/how-to-turn-googles-notebooklm-into-your-ultimate-personal-ai-tutor-zero-hallucinations-a07f61c1d8d7)
 
 ## Les modes de défaillance : que se passe-t-il lorsque vous faites le mauvais choix ?
 Les outils d'IA ne se contentent pas d'échouer différemment — ils échouent.systématiquement, chacun à sa manière.
