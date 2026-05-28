@@ -66,6 +66,9 @@ Voici ce qui distingue le Mirror :
 
 **Angle mort** :Si la réponse ne se trouve pas dans vos sources, elles ne peuvent pas vous aider. On obtient des résultats erronés si les données d'entrée sont mauvaises.
 
+**Exemples d'utilisations de NotebookLM** 
+* [Lire des articles de recherche à l'ère des LLM](https://pandeyparul.medium.com/reading-research-papers-in-the-age-of-llms-63b127d2ad38)
+
 ## Les modes de défaillance : que se passe-t-il lorsque vous faites le mauvais choix ?
 Les outils d'IA ne se contentent pas d'échouer différemment — ils échouent.systématiquement, chacun à sa manière.
 
